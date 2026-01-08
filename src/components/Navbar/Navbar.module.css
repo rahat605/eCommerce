@@ -1,0 +1,84 @@
+@import "../../vars.css";
+
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  padding: 5px 16px 5px 16px;
+  background-color: var(--color-bg);
+}
+
+.logoImg {
+  height: 50px;
+  width: 60px;
+}
+
+.menuItems {
+  justify-content: space-between;
+  align-items: center;
+  display: flex;
+  flex-direction: row;
+  gap: 30px;
+  align-items: center;
+  list-style: none;
+  color: var(--color-text);
+  font-size: 22px;
+  font-weight: 300;
+}
+
+.menuItems li:hover{
+  transform: scale(1.1);
+  /* font-weight: 400; */
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.carts {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.cartIcon {
+  height: 30px;
+  width: 30px;
+}
+
+.userIcon {
+  height: 30px;
+  width: 30px;
+}
+
+.cartCount{
+  display: flex;
+  height: 20px;
+  width: 20px;
+  align-items: center;
+  justify-content: center;
+  margin-top: -35px;
+  margin-left: -18px;
+  background:var(--color-secondary);
+  border-radius: 11px;
+  font-size: 10px;
+}
+
+.loginBtn{
+  height: 35px;
+  width: 70px;
+  border-radius: 35px;
+  color: var(--color-text);
+  background: white;
+  outline: none;
+  border: 1px solid #7a7a7a;
+  font-size: 17px;
+  font-weight: 400;
+  cursor: pointer;
+}
+
+.loginBtn:active{
+  background: var(--color-secondary);
+}

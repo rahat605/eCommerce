@@ -1,0 +1,8 @@
+@import "./vars.css";
+
+.App{
+    background-color: var(--color-mainBg);
+    width: 100vw;
+    height: 100%;
+    overflow: hidden;
+}

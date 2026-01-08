@@ -1,0 +1,10 @@
+:root {
+  /* colors */
+  --color-text: #2d2727;
+  --color-bg: #f8f3f3;
+  --color-secondary: #8e8b8b;
+
+
+  /* fonts */
+  --font-roboto: "roboto";
+}
