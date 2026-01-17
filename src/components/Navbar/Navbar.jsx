@@ -1,8 +1,10 @@
-import React from "react";
+import React, { useState } from "react";
 import { getImageUrl } from "../../utils";
+import { Link } from "react-router-dom";
 import styles from "./Navbar.module.css";
 
 const Navbar = () => {
+  const [menu, setMenu]= useState("home");
   return (
     <div className={styles.navbar}>
       <div>
@@ -13,25 +15,26 @@ const Navbar = () => {
         />
       </div>
       <ul className={styles.menuItems}>
-        <li>Home</li>
-        <li>Men</li>
-        <li>Women</li>
-        <li>Kids</li>
-        <li>Sales</li>
-        <li>Gift Voucher</li>
+        <li onClick={()=>{setMenu("home")}}><Link to="/">Home</Link>{menu==="home" ? <hr/>:<></>}</li>
+        <li onClick={()=>{setMenu("men")}}><Link to="/men">Men</Link>{menu==="men" ? <hr/>:<></>}</li>
+        <li onClick={()=>{setMenu("women")}}><Link to="/women">Women</Link>{menu==="women" ? <hr/>:<></>}</li>
+        <li onClick={()=>{setMenu("kids")}}><Link to="/kids">Kids</Link>{menu==="kids" ? <hr/>:<></>}</li>
+        <li onClick={()=>{setMenu("sales")}}><Link to="/sales">Sales</Link>{menu==="sales" ? <hr/>:<></>}</li>
+        <li onClick={()=>{setMenu("voucher")}}><Link to="/voucher">Gift Voucher</Link>{menu==="voucher" ? <hr/>:<></>}</li>
       </ul>
       <div className={styles.carts}>
-        <img
+        <Link to="/cart"><img
           src={getImageUrl("navbar/carts.png")}
           alt="card icon"
           className={styles.cartIcon}
-        />
+        /></Link>
         <div className={styles.cartCount}>0</div>
-        <img
+        <Link to="/login"><img
           src={getImageUrl("navbar/user.png")}
           alt="card icon"
           className={styles.userIcon}
-        />
+        /></Link>
+        
       </div>
     </div>
   );

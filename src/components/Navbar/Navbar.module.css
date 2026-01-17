@@ -27,6 +27,11 @@
   font-weight: 300;
 }
 
+.menuItems a{
+  text-decoration: none;
+  color: var(--color-text);
+}
+
 .menuItems li:hover{
   transform: scale(1.1);
   /* font-weight: 400; */
@@ -64,21 +69,4 @@
   background:var(--color-secondary);
   border-radius: 11px;
   font-size: 10px;
-}
-
-.loginBtn{
-  height: 35px;
-  width: 70px;
-  border-radius: 35px;
-  color: var(--color-text);
-  background: white;
-  outline: none;
-  border: 1px solid #7a7a7a;
-  font-size: 17px;
-  font-weight: 400;
-  cursor: pointer;
-}
-
-.loginBtn:active{
-  background: var(--color-secondary);
 }
