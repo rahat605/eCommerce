@@ -89,6 +89,7 @@
     align-items: center;
     justify-content: space-between;
     position: relative;
+    height: 60px;
   }
 
   .logoImg {
@@ -139,11 +140,6 @@
   .menuOpen {
     display: flex;
     z-index: 1;
-  }
-
-  .cartIcon,
-  .cartCount {
-    display: none;
   }
 
   .menuItems {
