@@ -14,7 +14,13 @@ const Navbar = () => {
           alt="Company Logo"
           className={styles.logoImg}
         />
-        <img src={getImageUrl("navbar/textlogo.png")} alt="text title" className={styles.mobileTitle} />
+        <Link to="/">
+          <img
+            src={getImageUrl("navbar/textlogo.png")}
+            alt="text title"
+            className={styles.mobileTitle}
+          />
+        </Link>
       </div>
       <div className={styles.menu}>
         <img
@@ -27,7 +33,10 @@ const Navbar = () => {
           alt="menu button"
           onClick={() => setMenuOpen(!menuOpen)}
         />
-        <ul className={styles.menuItems + (menuOpen ? " " + styles.menuOpen : "")} onClick={()=>setMenuOpen(false)}>
+        <ul
+          className={styles.menuItems + (menuOpen ? " " + styles.menuOpen : "")}
+          onClick={() => setMenuOpen(false)}
+        >
           <li
             onClick={() => {
               setMenu("home");
