@@ -6,7 +6,7 @@ const Hero = () => {
   return (
     <div className={Styles.hero}>
       <div className={Styles.heroLeft}>
-        <h2>Best deal! Best price!!</h2>
+        <h2>Best deal!! Best price!!</h2>
         <p>Best collection for everyone.</p>
         <img
           src={getImageUrl("hero/bag.png")}

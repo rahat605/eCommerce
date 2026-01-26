@@ -61,5 +61,11 @@
     .heroLeft{
         padding: 20px;
         width: 100%;
+        align-items: center;
+    }
+
+    .heroLeft h2{
+        font-size: 40px;
+        font-weight: 400px;
     }
 }
