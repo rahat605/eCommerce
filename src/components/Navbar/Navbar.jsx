@@ -14,7 +14,7 @@ const Navbar = () => {
           alt="Company Logo"
           className={styles.logoImg}
         />
-        <h1 className={styles.mobileTitle}>GOBUY</h1>
+        <img src={getImageUrl("navbar/textlogo.png")} alt="text title" className={styles.mobileTitle} />
       </div>
       <div className={styles.menu}>
         <img
