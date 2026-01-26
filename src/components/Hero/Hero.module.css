@@ -1,0 +1,55 @@
+@import "../../vars.css";
+
+.hero{
+    height: 100vh;
+    background: linear-gradient(180deg,#47fdae, #ffda 60%);
+    display: flex;
+}
+
+.heroLeft{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 10px;
+    padding-left: 180px;
+    padding-top: 50px;
+}
+
+.heroLeft h2{
+    color: var(--color-text);
+    font-family: var(--font-roboto);
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.heroLeft p{
+    color: var(--color-secondary);
+    font-size: 30px;
+    font-weight: 300;
+}
+
+.bag{
+    height: 90px;
+    width: 90px;
+}
+
+.heroBtn{
+    padding-top: 160px;
+}
+
+.btnItem{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 40px;
+    height: 60px;
+    width: 350px;
+    gap: 40px;
+    font-size: 25px;
+    background: #FF6F61;
+    color: var(--color-bg);
+    font-weight: 350;
+    border: none;
+    cursor: pointer;
+}
+
