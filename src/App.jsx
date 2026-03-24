@@ -6,6 +6,7 @@ import Home from "./pages/Home.jsx";
 import Product from "./pages/Product.jsx";
 import Cart from "./pages/Cart.jsx";
 import Login from "./pages/Login.jsx"
+import Popular from "./components/Popular/Popular.jsx";
 
 function App() {
   return (
@@ -20,10 +21,11 @@ function App() {
           <Route path="/sales" element={<Category category="sales" />} />
           <Route path="/voucher" element={<Category category="vaucher" />} />
           <Route path="/product" element={<Product />} />
-          <Route path=":productId" element={<Product />} />
+          <Route path="/productId" element={<Product />} />
           <Route path="/cart" element={<Cart />} />
           <Route path="/login" element={<Login />} />
         </Routes>
+        <Popular/>
       </BrowserRouter>
     </div>
   );

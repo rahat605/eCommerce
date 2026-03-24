@@ -1,0 +1,5 @@
+@import "./vars.css";
+
+.item{
+    display: flex;
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Shirts",
+    "imageSrc": "items/shirt.png"
+  },
+  {
+    "title": "Pants",
+    "imageSrc": "items/pants.png"
+  },
+  {
+    "title": "T-Shirts",
+    "imageSrc": "items/tshirt.png"
+  },
+  {
+    "title": "Shoes",
+    "imageSrc": "items/shoe.png"
+  }
+]

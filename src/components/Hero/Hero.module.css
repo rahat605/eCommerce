@@ -28,6 +28,14 @@
     font-weight: 300;
 }
 
+.heroRight img{
+    height: 450px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 450px;
+}
+
 .bag{
     height: 90px;
     width: 90px;

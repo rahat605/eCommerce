@@ -1,0 +1,20 @@
+@import "../../vars.css";
+
+.popular {
+  padding: 40px;
+  background: var(--color-bg);
+}
+
+.popularItem {
+  text-align: center;
+  font-size: 30px;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+}
+
+.items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
